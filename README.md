@@ -35,7 +35,7 @@ The joke is a $199 clip to keep the lid open. The useful part is wanting your Ma
 Requires **macOS**. Closed-lid sessions also require administrator access; ordinary awake sessions do not.
 
 ```sh
-git clone https://github.com/codewithriza/lidstay.git
+git clone https://github.com/rizamohamedt/lidstay.git
 cd lidstay
 mkdir -p "$HOME/.local/bin"
 install -m 755 bin/lidstay "$HOME/.local/bin/lidstay"
